@@ -41,6 +41,7 @@
       "modules/tiktok.js",
       "modules/tiktok-comments.js",
       "modules/instagram.js",
+      "modules/instagram-comments.js",
       "modules/linkedin.js",
       "modules/9gag.js",
       "modules/imgur.js",
